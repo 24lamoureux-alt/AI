@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-03](reports/2026/12/2026-12-03.md): Very thin coverage: Anthropic post-quantum joint statement and Microsoft SoftwareOK malware analysis; sites blocked by network allowlist
 - [2026-12-02](reports/2026/12/2026-12-02.md): Unverified: Canada NEXCOL export-permit system breach (suspected AI-assisted) and JERA data theft; snippet-only coverage due to blocked sites
 - [2026-12-01](reports/2026/12/2026-12-01.md): Rejetto HFS added to CISA KEV (due Dec 3), Movable Type CVSS 9.8 RCE exploited; snippet-only coverage due to blocked sites
 - [2026-11-30](reports/2026/11/2026-11-30.md): Unverified: Drupal and GeoServer KEV additions, Cisco Expressway CVE-2026-76466 exploited, 1Password breach; snippet-only coverage due to blocked sites
