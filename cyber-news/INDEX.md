@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-04](reports/2026/12/2026-12-04.md): Unverified: Microsoft 365 Copilot "ReLeak" zero-click exfiltration chains; near-empty coverage due to blocked sites
 - [2026-12-03](reports/2026/12/2026-12-03.md): Very thin coverage: Anthropic post-quantum joint statement and Microsoft SoftwareOK malware analysis; sites blocked by network allowlist
 - [2026-12-02](reports/2026/12/2026-12-02.md): Unverified: Canada NEXCOL export-permit system breach (suspected AI-assisted) and JERA data theft; snippet-only coverage due to blocked sites
 - [2026-12-01](reports/2026/12/2026-12-01.md): Rejetto HFS added to CISA KEV (due Dec 3), Movable Type CVSS 9.8 RCE exploited; snippet-only coverage due to blocked sites
