@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-09](reports/2026/12/2026-12-09.md): Unverified: Exchange OWA zero-day exploited (CISA Dec 10 deadline), Dec Patch Tuesday, Fortra revokes Cobalt Strike keys; snippet-only coverage due to blocked sites
 - [2026-12-08](reports/2026/12/2026-12-08.md): No verifiable in-window items; network allowlist blocks key sources; 12-07 Exchange CVE ID appears wrong (likely CVE-2026-42897, May 2026)
 - [2026-12-07](reports/2026/12/2026-12-07.md): Unverified: actively exploited Exchange zero-day CVE-2026-145693; Anthropic/OpenAI joint cryptography-weakness statement; very thin coverage due to blocked sites
 - [2026-12-04](reports/2026/12/2026-12-04.md): Unverified: Microsoft 365 Copilot "ReLeak" zero-click exfiltration chains; near-empty coverage due to blocked sites
