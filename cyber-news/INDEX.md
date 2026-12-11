@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-11](reports/2026/12/2026-12-11.md): Anthropic raises misalignment risk assessment and flags weight-security gaps; AI-agent attack stories unverified; most sources blocked by network allowlist
 - [2026-12-10](reports/2026/12/2026-12-10.md): No verifiable in-window items; Anthropic quiet, key sources blocked by network allowlist; unverified Exchange CVE-2026-145693 lead
 - [2026-12-09](reports/2026/12/2026-12-09.md): Unverified: Exchange OWA zero-day exploited (CISA Dec 10 deadline), Dec Patch Tuesday, Fortra revokes Cobalt Strike keys; snippet-only coverage due to blocked sites
 - [2026-12-08](reports/2026/12/2026-12-08.md): No verifiable in-window items; network allowlist blocks key sources; 12-07 Exchange CVE ID appears wrong (likely CVE-2026-42897, May 2026)

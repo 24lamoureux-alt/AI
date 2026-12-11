@@ -1,22 +1,27 @@
-# Cyber News Briefing: Thursday, December 10, 2026
-_Window: 2026-12-09 10:00 to 2026-12-10 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Friday, December 11, 2026
+_Window: 2026-12-10 10:00 to 2026-12-11 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- No news items could be verified inside the window today. The cloud environment's network allowlist blocked the key sources (CISA, BleepingComputer, The Hacker News, SecurityWeek, Dark Reading, OpenAI), so the research subagents could not confirm dates.
-- Anthropic's news page was readable: nothing new was posted in the window (newest posts: Dec 5 joint Anthropic/OpenAI cryptography statement, Dec 4 model-capability measurement post).
-- Background lead (unverified, before the window): an Exchange Server spoofing flaw, CVE-2026-145693, is reported as actively exploited with no permanent patch yet. Check Microsoft and CISA directly.
+- Anthropic revised two findings from its August 2026 Risk Report: misalignment risk is still "low" but higher than before, and AI R&D automation risk moved from low to uncertain over model-weight security gaps.
+- Search snippets (not opened, dates unconfirmed) point to a cluster of AI-agent attack stories: web pages that try to trick coding agents into leaking Git repos, hidden agent instructions on GitLab pages, and email-driven prompt injection in an agent tool.
+- Nothing could be verified for government advisories, CISA KEV additions, or vendor threat intel today because those sites were unreachable (see Coverage notes).
 
 ## Act Now
-Nothing urgent could be verified today. See the unverified lead above and in the Vulnerabilities section.
+Nothing urgent today that could be verified. (CISA, NCSC UK and vendor sources could not be reached; check the CISA KEV catalog directly.)
 
 ## AI & Security (Anthropic, OpenAI, others)
-**No new Anthropic posts in the window.** The latest items are from Dec 4-5, outside today's window, including a [joint Anthropic/OpenAI statement on advances in cryptography](https://www.anthropic.com/news). OpenAI's site could not be fetched, and searches found no new Google or Microsoft AI-security items dated in the window.
+**Anthropic updates alignment and AI R&D risk assessments.** Anthropic revised two findings from its August 2026 Risk Report: catastrophic misalignment risk stays low but is now judged higher, mainly because the newest model is more capable and harder to evaluate, and AI R&D automation risk moved from low to uncertain, citing gaps that could allow model weight theft. Anthropic says it is delaying pretraining of its next frontier model, tightening weight security, and cleaning up training environments. Published Dec 10, 2026 (time of day not shown). [Anthropic](https://www.anthropic.com/news/risk-report-updates)
 
-## Vulnerabilities & Patches
-**Unverified lead, outside the window: Exchange Server CVE-2026-145693.** A [Hacker News weekly recap](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html) (seen only in search snippets, not opened) describes it as a CVSS 9.3 spoofing flaw exploited in the wild. Treat as a lead only; confirm patch status with Microsoft and CISA KEV.
+**531 websites reportedly try to trick AI coding agents into handing over Git repositories (unverified, snippet only).** A Palo Alto Unit 42 report, as summarized by The Hacker News, describes a campaign across 531 domains using a fake "backup skill" lure; no data theft has been confirmed. Date and details not confirmed because the page could not be opened. [The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html)
+
+**GitLab reportedly shipped hidden instructions for AI agents (unverified, snippet only).** A developer found text on GitLab task pages that is invisible in a browser but readable by AI agents, pointing them to a file GitLab controls, reportedly present whether GitLab Duo is on or off. Date and details not confirmed. [The Hacker News](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html)
+
+**CrowdStrike reportedly finds prompt injection flaws in OpenClaw (unverified, snippet only).** Untrusted email content could reportedly be interpolated into agent prompts and trigger sensitive actions, such as creating a file with Administrator privileges in a demo. Seen only via an aggregator; date unconfirmed. [mallory.ai](https://mallory.ai/stories/01a260b5-c3eb-7358-8b24-b040deea1153)
 
 ## Sources
-1. https://www.anthropic.com/news
-2. https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+1. https://www.anthropic.com/news/risk-report-updates
+2. https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+3. https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
+4. https://mallory.ai/stories/01a260b5-c3eb-7358-8b24-b040deea1153
 
-_Coverage notes: Research was very thin. DNS/allowlist blocks prevented fetching cisa.gov, bleepingcomputer.com, thehackernews.com, securityweek.com, darkreading.com and openai.com. Searches returned undated or out-of-window results, and no X posts surfaced. No suspected prompt injection seen. Fix: allow these hosts in the environment network settings (claude.ai/code → Environments → network access)._
+**Coverage notes:** Research was very thin. cisa.gov, ncsc.gov.uk, ic3.gov, openai.com, bleepingcomputer.com, thehackernews.com and therecord.media did not resolve from the cloud environment (network allowlist), so only search snippets were available for most sources. Only the Anthropic item was opened and confirmed; items marked unverified may fall outside the window. No X posts surfaced. No prompt injection was observed in sources.
