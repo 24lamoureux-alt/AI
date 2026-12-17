@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-17](reports/2026/12/2026-12-17.md): No verifiable security items in window; only an Anthropic/Arm hardware-standard post seen; most sources blocked by network allowlist
 - [2026-12-16](reports/2026/12/2026-12-16.md): Anthropic, OpenAI and Meta disrupt Russia-linked deceptive recruitment operation using Claude; unverified OnlyOffice KEV and FortiWeb exploitation leads; most sources blocked
 - [2026-12-15](reports/2026/12/2026-12-15.md): No verifiable in-window items; untitled Anthropic Dec 15 announcement label unconfirmed; sources blocked by network allowlist
 - [2026-12-14](reports/2026/12/2026-12-14.md): No verifiable in-window items; unverified IIS and Exchange zero-day leads; sources blocked by network allowlist
