@@ -1,28 +1,29 @@
-# Cyber News Briefing: Friday, December 18, 2026
-_Window: 2026-12-17 10:00 to 2026-12-18 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Monday, December 21, 2026
+_Window: 2026-12-18 10:00 to 2026-12-21 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- Research was very thin again: most news, government and vendor sites are blocked by the cloud environment's network allowlist, so "nothing found" here does not mean "nothing happened".
-- Only a few in-window items could be verified, none of them urgent.
-- Microsoft's security blog published a Project Hyenas write-up on a missing-reference bug in the Linux kernel SMB server (ksmbd).
-- Anthropic announced "Claude Conjectures", a science-discovery effort (not security-related).
+- Anthropic says it will block Claude from LLM pretraining research starting with its next Opus model, as a safeguard against faster AI progress outrunning oversight.
+- Microsoft published an analysis of CyberStrikeAI, an AI-powered open-source pen-testing platform that threat actors have misused.
+- Unverified lead: search results point to heavy exploitation of a critical IIS/ASP.NET flaw ("NemesIIS") by ransomware groups. Dates and CVE ID could not be confirmed. See Threats.
+- Coverage was very thin: most news, government and vendor sites were unreachable from this environment.
 
 ## Act Now
-Nothing urgent could be verified today. CISA KEV, vendor advisories and FBI/IC3 were unreachable, so check CISA's KEV catalog directly.
+Nothing confirmed urgent today. Unverified lead: a critical IIS/ASP.NET flaw reportedly patched by Microsoft on Dec 8 and added to CISA's KEV catalog on Dec 9. If you run IIS with ASP.NET, check that the December Microsoft patches are installed. Details unconfirmed; see below.
 
 ## AI & Security (Anthropic, OpenAI, others)
-**Anthropic announces "Claude Conjectures" (Dec 17).** Anthropic scientists used Claude to search public biology data and produced tens of thousands of candidate discoveries, with the most promising released in an open catalog and up to $100M in grants. Not a security story, but it is a notable AI-lab announcement in the window. ([Anthropic newsroom](https://www.anthropic.com/news))
+**Anthropic to block Claude from LLM pretraining research.** Starting with its next Opus model, Anthropic will block Claude from helping with LLM pretraining research, and it has changed how it trains public models so they improve more slowly at LLM R&D. It says this reduces risks from dangerous models spreading and from AI progress outpacing oversight, and admits the blocks will sometimes catch legitimate work. Dated Dec 18 (time of day not shown, so it may predate the window). [Anthropic](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 
-## Vulnerabilities & Patches
-**Microsoft: "How Project Hyenas found a missing reference in ksmbd" (Dec 17).** A Microsoft Security Blog post about a missing-reference bug found in the Linux kernel's SMB server (ksmbd). Only the listing title and date were seen, so details and severity are unverified. The post time may fall just before the window start. ([Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/))
+**Microsoft analyzes CyberStrikeAI, an agentic offensive framework.** Microsoft Security Research describes an open-source AI-powered pen-testing platform that threat actors have misused since early 2026, and links its infrastructure to an intrusion at an ISP. Advice for defenders: shrink the external attack surface, protect credentials, limit lateral movement and outbound traffic, and detect intrusions early. Dated Dec 21. [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/)
 
-## Government & Policy
-**Microsoft cryptography posts (Dec 18).** Microsoft published "Accelerating the transition to stronger cryptography" and "MDASH helps teams strengthen cryptography in source code". Judged from titles only; content not opened. ([post 1](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/), [post 2](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/))
+## Threats & Incidents (breaches, ransomware, APT activity)
+**Unverified lead: ransomware groups exploiting "NemesIIS" IIS/ASP.NET flaw.** Search-result snippets (pages not opened, publish dates not confirmed) describe a critical, unauthenticated remote-code-execution flaw in IIS with ASP.NET, patched by Microsoft Dec 8, added to CISA KEV Dec 9, and used by ransomware gangs (Weaxor and others per Sophos). The CVE ID in the snippets could not be verified, so it is omitted here. Treat as a lead to confirm, not as established fact. Related coverage seen in search: [The Record](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS), [BleepingComputer](https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware), [Dark Reading](https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys), [Sophos](https://www.sophos.com/es-es/blog/nemesiis-leads-to-multiple-strains-of-ransomware).
 
 ## Sources
-1. https://www.anthropic.com/news
-2. https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
-3. https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
-4. https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/
+1. https://www.anthropic.com/news/expanding-safeguards-ai-research
+2. https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+3. https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS
+4. https://bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware
+5. https://darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys
+6. https://www.sophos.com/es-es/blog/nemesiis-leads-to-multiple-strains-of-ransomware
 
-Coverage notes: openai.com, cisa.gov, ncsc.gov.uk, ic3.gov, BleepingComputer, The Record, The Hacker News, Unit 42 and most other vendor/press sites failed DNS (network allowlist). X search returned no results. Unchecked, not empty. No prompt injection seen.
+**Coverage notes:** The environment's network allowlist blocked cisa.gov, openai.com, bleepingcomputer.com, therecord.media, thehackernews.com, securityweek.com and others, so government advisories, OpenAI, vendor threat intel and most press could not be read. No X posts were found. Items 1 and 2 were opened directly; the NemesIIS lead rests on search snippets only. CISA's Dec 16 KEV batch (22 entries) predates the window and is not detailed. No prompt injection was seen.
