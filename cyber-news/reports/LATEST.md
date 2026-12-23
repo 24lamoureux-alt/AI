@@ -1,25 +1,29 @@
-# Cyber News Briefing: Tuesday, December 22, 2026
-_Window: 2026-12-21 10:00 to 2026-12-22 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Wednesday, December 23, 2026
+_Window: 2026-12-22 10:00 to 2026-12-23 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- Coverage is very thin today: most news, government and vendor sites are blocked by the cloud environment's network allowlist.
-- No verifiable actively exploited vulnerabilities or urgent patches were found in the window.
-- Anthropic's news index lists four Dec 21 posts, including a Claude Opus 5.6 / Sonnet 5.6 launch and AI-safety policy posts (titles only; posts not opened).
+- Very thin day: most news, government and vendor sites are blocked by the cloud environment's network allowlist, so only search-result snippets were available.
+- Apple shipped iOS/iPadOS 27.3.1 to fix an actively exploited zero-day (released Dec 21, still being covered Dec 22). Update if you haven't.
+- Eurostar disclosed a customer-data breach via a supplier application (disclosed just before the window; follow-up coverage Dec 22).
+- No new Anthropic items were verifiable inside the window; OpenAI's site was unreachable.
 
 ## Act Now
-Nothing urgent confirmed today (but see Coverage notes: CISA and vendor sources could not be reached).
+**Apple iOS/iPadOS 27.3.1 fixes an exploited zero-day (CVE-2026-145459).** A MobileBackup flaw allows arbitrary code execution via a crafted SQLite database and was reportedly used in targeted attacks. The same release fixes WebKit CVE-2026-145443 and BoringSSL CVE-2026-114015. Fix: update to iOS/iPadOS 27.3.1. The release predates the window (Dec 21); included because it is actively exploited and was still being covered Dec 22. Based on search snippets, not opened. Sources: [Apple](https://support.apple.com/en-ae/150281), [MacRumors](https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/), [SecurityOnline](https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/).
 
-## AI & Security (Anthropic, OpenAI, others)
-**Anthropic announces Claude Opus 5.6 and Claude Sonnet 5.6.** Listed on Anthropic's news index with a Dec 21 date. Summary is inferred from the title only; the post was not opened. ([source](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6))
+## Threats & Incidents (breaches, ransomware, APT activity)
+**Eurostar discloses data breach via a supplier application.** Unauthorised activity was detected Dec 17 and customers were emailed around Dec 20. Reports differ on exactly what was exposed (names, emails, phone numbers, dates of birth or booking references). Eurostar says no payment, passport or password data was affected. Disclosure predates the window; included from a Dec 22 roundup. Sources: [BleepingComputer](https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach), [The Record](https://therecord.media/eurostar-cyberattack-europe-trains).
 
-**Anthropic shares its current approach to aligning Claude.** Dec 21 research post listed on the news index; content not reviewed. ([source](https://www.anthropic.com/research/aligning-claude))
+**ScyllaDB Cloud zero-day reportedly exposed data of 11 customers.** An internet-exposed monitoring service was exploited between Dec 16 and 19, per an investigation published Dec 22 by NebuSec. Only a secondary source was seen: [crypto.news](https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/).
 
-**Anthropic posts on updating Claude's constitution and piloting a "speed limit" on AI self-improvement.** Both listed with Dec 21 dates on the news index; titles only, details unverified. ([constitution](https://www.anthropic.com/news/updating-claudes-constitution), [speed limit](https://www.anthropic.com/news/piloting-a-speed-limit))
+**PyMilvus package supply-chain compromise and a "USPS Cabal" claim** appeared as headlines in a Dec 22 aggregator roundup. No details were verified. Source: [IT Security News roundup](https://www.itsecuritynews.info/it-security-news-roundup-2026-12-22-eurostar-breach-usps-cabal-claim-iphone-zero-day-patched/).
 
 ## Sources
-1. https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
-2. https://www.anthropic.com/research/aligning-claude
-3. https://www.anthropic.com/news/updating-claudes-constitution
-4. https://www.anthropic.com/news/piloting-a-speed-limit
+1. https://support.apple.com/en-ae/150281
+2. https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/
+3. https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/
+4. https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach
+5. https://therecord.media/eurostar-cyberattack-europe-trains
+6. https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/
+7. https://www.itsecuritynews.info/it-security-news-roundup-2026-12-22-eurostar-breach-usps-cabal-claim-iphone-zero-day-patched/
 
-**Coverage notes:** CISA, BleepingComputer, The Record and The Hacker News were unreachable (DNS failures from the network allowlist); other press, vendor-intel, NCSC and FBI sources were not tested. OpenAI, Google and Microsoft searches returned nothing dated in the window. Anthropic items come from an index page showing dates only, so exact publish times may fall just before the window start. No prompt injection observed.
+_Coverage notes: cisa.gov, BleepingComputer, The Hacker News, The Record and openai.com were unreachable (network allowlist); nothing was opened, and all items come from search snippets. Anthropic's news page showed nothing dated in the window. No X posts were surfaced. No prompt injection was observed._
