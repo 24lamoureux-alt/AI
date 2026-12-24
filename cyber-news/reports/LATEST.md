@@ -1,29 +1,26 @@
-# Cyber News Briefing: Wednesday, December 23, 2026
-_Window: 2026-12-22 10:00 to 2026-12-23 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Thursday, December 24, 2026
+_Window: 2026-12-23 10:00 to 2026-12-24 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- Very thin day: most news, government and vendor sites are blocked by the cloud environment's network allowlist, so only search-result snippets were available.
-- Apple shipped iOS/iPadOS 27.3.1 to fix an actively exploited zero-day (released Dec 21, still being covered Dec 22). Update if you haven't.
-- Eurostar disclosed a customer-data breach via a supplier application (disclosed just before the window; follow-up coverage Dec 22).
-- No new Anthropic items were verifiable inside the window; OpenAI's site was unreachable.
+- No items with a verifiable publish date inside the window were found; most news and government sites are blocked by the cloud environment's network allowlist.
+- Unconfirmed leads (dates not verified, from search snippets only) are listed below for manual follow-up.
 
 ## Act Now
-**Apple iOS/iPadOS 27.3.1 fixes an exploited zero-day (CVE-2026-145459).** A MobileBackup flaw allows arbitrary code execution via a crafted SQLite database and was reportedly used in targeted attacks. The same release fixes WebKit CVE-2026-145443 and BoringSSL CVE-2026-114015. Fix: update to iOS/iPadOS 27.3.1. The release predates the window (Dec 21); included because it is actively exploited and was still being covered Dec 22. Based on search snippets, not opened. Sources: [Apple](https://support.apple.com/en-ae/150281), [MacRumors](https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/), [SecurityOnline](https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/).
+Nothing urgent today (nothing verified). Unverified leads worth a manual check: a critical Trellix HX appliance vulnerability (hotfixes dated Dec 7-16 per vendor, so likely older than this window) and a reported Apple iOS/iPadOS 27.3.1 patch for a zero-day reportedly exploited in targeted attacks (see the Dec 23 briefing for Apple coverage).
+
+## AI & Security (Anthropic, OpenAI, others)
+- **Anthropic news page shows an undated-title "December 24, 2026" Announcements entry.** The page was opened but the entry had no title or link, so it could not be reported. Newest titled posts are from Dec 21 (outside the window). [Anthropic News](https://www.anthropic.com/news)
 
 ## Threats & Incidents (breaches, ransomware, APT activity)
-**Eurostar discloses data breach via a supplier application.** Unauthorised activity was detected Dec 17 and customers were emailed around Dec 20. Reports differ on exactly what was exposed (names, emails, phone numbers, dates of birth or booking references). Eurostar says no payment, passport or password data was affected. Disclosure predates the window; included from a Dec 22 roundup. Sources: [BleepingComputer](https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach), [The Record](https://therecord.media/eurostar-cyberattack-europe-trains).
+- **Unverified lead: Duke University and Carnegie Mellon reported cyberattacks.** Duke reportedly tightened network access (VPN/"Duke Verified" lockdown) after weekend attacks; no culprit or confirmed data theft reported. Publish date not confirmed (probably Dec 21-23). [Becker's](https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/duke-blocks-thousands-of-devices-as-ai-powered-attacks-surge/), [WRAL](https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/)
 
-**ScyllaDB Cloud zero-day reportedly exposed data of 11 customers.** An internet-exposed monitoring service was exploited between Dec 16 and 19, per an investigation published Dec 22 by NebuSec. Only a secondary source was seen: [crypto.news](https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/).
-
-**PyMilvus package supply-chain compromise and a "USPS Cabal" claim** appeared as headlines in a Dec 22 aggregator roundup. No details were verified. Source: [IT Security News roundup](https://www.itsecuritynews.info/it-security-news-roundup-2026-12-22-eurostar-breach-usps-cabal-claim-iphone-zero-day-patched/).
+## Vulnerabilities & Patches
+- **Unverified lead: Trellix HX appliance critical vulnerabilities.** Vendor advisory lists hotfixes; likely predates the window. [Trellix](https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/)
 
 ## Sources
-1. https://support.apple.com/en-ae/150281
-2. https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/
-3. https://securityonline.info/apple-ios-zero-day-cve-2026-145459-exploited/
-4. https://bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach
-5. https://therecord.media/eurostar-cyberattack-europe-trains
-6. https://crypto.news/scylla-cloud-zero-day-attack-customer-data-breach/
-7. https://www.itsecuritynews.info/it-security-news-roundup-2026-12-22-eurostar-breach-usps-cabal-claim-iphone-zero-day-patched/
+1. https://www.anthropic.com/news
+2. https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/duke-blocks-thousands-of-devices-as-ai-powered-attacks-surge/
+3. https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/
+4. https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/
 
-_Coverage notes: cisa.gov, BleepingComputer, The Hacker News, The Record and openai.com were unreachable (network allowlist); nothing was opened, and all items come from search snippets. Anthropic's news page showed nothing dated in the window. No X posts were surfaced. No prompt injection was observed._
+**Coverage notes:** WebFetch failed (DNS/allowlist) for cisa.gov, openai.com, bleepingcomputer.com, therecord.media, thehackernews.com. Vendor blogs, NCSC UK and several press outlets were not checked. X search returned nothing. No prompt injection seen. Allowlisting these hosts (claude.ai/code → Environments → Default) would fix thin reports.

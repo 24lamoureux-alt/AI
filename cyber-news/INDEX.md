@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-24](reports/2026/12/2026-12-24.md): No verifiable in-window items; unconfirmed leads on Duke/CMU attacks and Trellix HX flaws; most sources blocked
 - [2026-12-23](reports/2026/12/2026-12-23.md): Apple patches exploited iOS zero-day; Eurostar supplier-related breach; very thin coverage, most sources blocked
 - [2026-12-22](reports/2026/12/2026-12-22.md): Anthropic lists Claude Opus 5.6/Sonnet 5.6 launch and AI-safety policy posts; no verifiable threats or advisories; most sources blocked
 - [2026-12-21](reports/2026/12/2026-12-21.md): Anthropic to block Claude from LLM pretraining research; Microsoft on CyberStrikeAI; unverified NemesIIS IIS ransomware lead; most sources blocked
