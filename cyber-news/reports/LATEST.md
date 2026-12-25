@@ -1,26 +1,24 @@
-# Cyber News Briefing: Thursday, December 24, 2026
-_Window: 2026-12-23 10:00 to 2026-12-24 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Friday, December 25, 2026
+_Window: 2026-12-24 10:00 to 2026-12-25 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- No items with a verifiable publish date inside the window were found; most news and government sites are blocked by the cloud environment's network allowlist.
-- Unconfirmed leads (dates not verified, from search snippets only) are listed below for manual follow-up.
+- No item could be verified as published inside the window; holiday timing and network restrictions on most news sources limited coverage.
+- Unconfirmed leads (dates not verified): a ServiceNow AI Platform zero-day flagged by CISA, Quantum CatDV zero-days added to KEV, and a reported ScyllaDB breach.
+- Anthropic's news page showed nothing new dated Dec 24; latest dated posts were Dec 21 and earlier.
 
 ## Act Now
-Nothing urgent today (nothing verified). Unverified leads worth a manual check: a critical Trellix HX appliance vulnerability (hotfixes dated Dec 7-16 per vendor, so likely older than this window) and a reported Apple iOS/iPadOS 27.3.1 patch for a zero-day reportedly exploited in targeted attacks (see the Dec 23 briefing for Apple coverage).
+Nothing confirmed urgent today. Unverified leads worth checking directly (publish dates not confirmed, may predate the window):
+- **ServiceNow AI Platform zero-day (reported).** A SecurityWeek search summary says CISA urged patching of a critical sandbox-escape flaw exploited as a zero-day, with a reported federal deadline of Dec 25. The CVE ID in the snippet looked malformed; verify against ServiceNow and CISA. [SecurityWeek](https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/)
+- **Quantum CatDV Server zero-days (reported).** The Hacker News reports two flaws exploited to create admin accounts and write files, with Six Apart Movable Type and CatDV flaws reportedly added to CISA KEV. Quantum reportedly confirmed exploitation against a customer on CatDV 10.8.0. [The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html)
 
-## AI & Security (Anthropic, OpenAI, others)
-- **Anthropic news page shows an undated-title "December 24, 2026" Announcements entry.** The page was opened but the entry had no title or link, so it could not be reported. Newest titled posts are from Dec 21 (outside the window). [Anthropic News](https://www.anthropic.com/news)
+## Threats & Incidents
+- **ScyllaDB breach (reported, unverified).** A SecurityWeek snippet says an attacker used a zero-day to reach ScyllaDB's development, CI/CD and production environments. Article link and date were not confirmed. [SecurityWeek](https://www.securityweek.com/)
 
-## Threats & Incidents (breaches, ransomware, APT activity)
-- **Unverified lead: Duke University and Carnegie Mellon reported cyberattacks.** Duke reportedly tightened network access (VPN/"Duke Verified" lockdown) after weekend attacks; no culprit or confirmed data theft reported. Publish date not confirmed (probably Dec 21-23). [Becker's](https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/duke-blocks-thousands-of-devices-as-ai-powered-attacks-surge/), [WRAL](https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/)
-
-## Vulnerabilities & Patches
-- **Unverified lead: Trellix HX appliance critical vulnerabilities.** Vendor advisory lists hotfixes; likely predates the window. [Trellix](https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/)
+## Coverage notes
+Research was very thin. WebFetch could not reach cisa.gov, bleepingcomputer.com, therecord.media, thehackernews.com or openai.com (network allowlist), and most vendor/government sources were not checked. Anthropic's news page was reachable; its newest dated post was Dec 21 (a "December 25" heading appeared with no title). Items above come from search snippets with unconfirmed dates. No prompt injection was observed.
 
 ## Sources
-1. https://www.anthropic.com/news
-2. https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/duke-blocks-thousands-of-devices-as-ai-powered-attacks-surge/
-3. https://www.wral.com/news/local/duke-carnegie-mellon-cyber-attack-december-2026/
-4. https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/
-
-**Coverage notes:** WebFetch failed (DNS/allowlist) for cisa.gov, openai.com, bleepingcomputer.com, therecord.media, thehackernews.com. Vendor blogs, NCSC UK and several press outlets were not checked. X search returned nothing. No prompt injection seen. Allowlisting these hosts (claude.ai/code → Environments → Default) would fix thin reports.
+1. https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/
+2. https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
+3. https://www.securityweek.com/
+4. https://www.anthropic.com/news
