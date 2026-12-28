@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-28](reports/2026/12/2026-12-28.md): No verifiable in-window items over the holiday weekend; most sources blocked
 - [2026-12-25](reports/2026/12/2026-12-25.md): No verified in-window items; unconfirmed leads on ServiceNow AI Platform zero-day, Quantum CatDV zero-days, ScyllaDB breach; most sources blocked
 - [2026-12-24](reports/2026/12/2026-12-24.md): No verifiable in-window items; unconfirmed leads on Duke/CMU attacks and Trellix HX flaws; most sources blocked
 - [2026-12-23](reports/2026/12/2026-12-23.md): Apple patches exploited iOS zero-day; Eurostar supplier-related breach; very thin coverage, most sources blocked
