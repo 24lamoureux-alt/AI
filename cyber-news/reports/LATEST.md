@@ -1,14 +1,18 @@
-# Cyber News Briefing: Monday, December 28, 2026
-_Window: 2026-12-25 10:00 to 2026-12-28 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Tuesday, December 29, 2026
+_Window: 2026-12-28 10:00 to 2026-12-29 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- No verifiable in-window items were found today; the holiday weekend appears quiet and most news and government sites are blocked from this environment.
-- Nothing confirmed as actively exploited or urgent in the window.
+- No verified in-window advisories, exploited vulnerabilities, or AI-lab security posts were found today; most source sites were unreachable from the research environment.
+- One low-confidence lead: Phoenix Contact (German industrial automation vendor) reportedly disclosed data theft and an IT shutdown, possibly ransomware preparation.
+- Anthropic's newest news post is still dated Dec 21, 2026; nothing new was published in the window.
 
 ## Act Now
-Nothing urgent today.
+Nothing urgent confirmed today. (CISA and vendor advisory sources could not be checked, so absence of items is not confirmation of absence of threats.)
+
+## Threats & Incidents (breaches, ransomware, APT activity)
+**Phoenix Contact reports cyberattack, data theft and IT shutdown (low confidence).** The industrial automation firm reportedly said data was stolen and that it shut down IT systems as a precaution, with the attack pattern pointing to ransomware preparation; no group has claimed it. Seen only via an aggregator's search snippet (page not opened), so treat as unverified. [ForeThreat](https://forethreat.com/news/phoenix-contact-cyberattack-data-theft-dec-2026/)
 
 ## Sources
-1. None cited. Anthropic's news page ([anthropic.com/news](https://www.anthropic.com/news)) showed no items dated Dec 25-28; newest entries were dated Dec 21 (outside the window).
+1. https://forethreat.com/news/phoenix-contact-cyberattack-data-theft-dec-2026/
 
-Coverage notes: OpenAI, CISA, BleepingComputer, The Record and The Hacker News fetches failed (outside the network allowlist). Searches returned nothing dated inside the window, and no X posts were visible. Items seen only in secondary sources, such as a record-size CISA KEV batch reported Dec 16-17, predate the window and are omitted. No prompt injection observed. To fix, allow cisa.gov, openai.com and the main security press domains in the environment's network settings.
+**Coverage notes:** The environment's network allowlist blocked CISA, OpenAI, BleepingComputer, The Record, The Hacker News, SecurityWeek and others (DNS failures), so only web search snippets were available. Anthropic's news page was readable and showed no new posts in the window. NCSC UK, FBI/IC3, and most vendor threat-intel blogs were not checked. No X posts could be found. No prompt injection observed.
