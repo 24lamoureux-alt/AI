@@ -1,18 +1,24 @@
-# Cyber News Briefing: Tuesday, December 29, 2026
-_Window: 2026-12-28 10:00 to 2026-12-29 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Wednesday, December 30, 2026
+_Window: 2026-12-29 10:00 to 2026-12-30 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- No verified in-window advisories, exploited vulnerabilities, or AI-lab security posts were found today; most source sites were unreachable from the research environment.
-- One low-confidence lead: Phoenix Contact (German industrial automation vendor) reportedly disclosed data theft and an IT shutdown, possibly ransomware preparation.
-- Anthropic's newest news post is still dated Dec 21, 2026; nothing new was published in the window.
+- No items could be verified inside the window; the cloud environment's network allowlist blocked CISA, NCSC UK, IC3, vendor blogs and the major security press.
+- Unconfirmed leads (search snippets only, not opened): a reported Google Gemini code-copy intrusion, an Anthropic Claude Desktop device-check test, and a LiteLLM compromise via a React2Shell chain.
+- Newest confirmed context: CISA KEV additions on Dec 23 (Movable Type, Quantum CatDV) were already covered earlier.
 
 ## Act Now
-Nothing urgent confirmed today. (CISA and vendor advisory sources could not be checked, so absence of items is not confirmation of absence of threats.)
+Nothing urgent today (nothing verified; see Coverage notes).
 
-## Threats & Incidents (breaches, ransomware, APT activity)
-**Phoenix Contact reports cyberattack, data theft and IT shutdown (low confidence).** The industrial automation firm reportedly said data was stolen and that it shut down IT systems as a precaution, with the attack pattern pointing to ransomware preparation; no group has claimed it. Seen only via an aggregator's search snippet (page not opened), so treat as unverified. [ForeThreat](https://forethreat.com/news/phoenix-contact-cyberattack-data-theft-dec-2026/)
+## AI & Security (Anthropic, OpenAI, others)
+**Unverified lead: Google Gemini model code reportedly copied via employee credential.** Aggregator snippets say an intruder used an employee credential in a testing environment around Dec 24-25; details differ between snippets and no article was opened. Treat as unconfirmed. ([The Hacker News](https://thehackernews.com/), [Security Affairs](https://securityaffairs.com/), homepage links only)
+
+**Unverified lead: Anthropic Claude Desktop fraud-prevention test.** An aggregator reports a December test on under 10% of accounts included a hidden device-check module that Anthropic says it removed, deleting the data. Not confirmed from a primary source. ([AI Weekly, Dec 29](https://aiweekly.co/ai-news-today/edition/2026-12-29))
+
+**Unverified lead: LiteLLM deployment compromised via React2Shell chain.** Reported to have exposed validated provider API keys; unconfirmed. ([AI Weekly, Dec 29](https://aiweekly.co/ai-news-today/edition/2026-12-29))
 
 ## Sources
-1. https://forethreat.com/news/phoenix-contact-cyberattack-data-theft-dec-2026/
+1. https://thehackernews.com/ (homepage, unverified)
+2. https://securityaffairs.com/ (homepage, unverified)
+3. https://aiweekly.co/ai-news-today/edition/2026-12-29 (unverified aggregator)
 
-**Coverage notes:** The environment's network allowlist blocked CISA, OpenAI, BleepingComputer, The Record, The Hacker News, SecurityWeek and others (DNS failures), so only web search snippets were available. Anthropic's news page was readable and showed no new posts in the window. NCSC UK, FBI/IC3, and most vendor threat-intel blogs were not checked. No X posts could be found. No prompt injection observed.
+Coverage notes: All three research agents found zero items verifiable inside the window. cisa.gov, bleepingcomputer.com, therecord.media, thehackernews.com and aiweekly.co failed DNS/allowlist checks; other hosts were not tried. No x.com posts surfaced. Fix: allow these hosts in claude.ai/code → Environments → Default → network access.

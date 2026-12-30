@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2026-12-30](reports/2026/12/2026-12-30.md): No verified in-window items; unconfirmed leads on Gemini code-copy intrusion, Claude Desktop device-check test, LiteLLM compromise; most sources blocked
 - [2026-12-29](reports/2026/12/2026-12-29.md): No verified in-window items; unconfirmed Phoenix Contact cyberattack lead; most sources blocked
 - [2026-12-28](reports/2026/12/2026-12-28.md): No verifiable in-window items over the holiday weekend; most sources blocked
 - [2026-12-25](reports/2026/12/2026-12-25.md): No verified in-window items; unconfirmed leads on ServiceNow AI Platform zero-day, Quantum CatDV zero-days, ScyllaDB breach; most sources blocked
