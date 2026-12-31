@@ -1,24 +1,16 @@
-# Cyber News Briefing: Wednesday, December 30, 2026
-_Window: 2026-12-29 10:00 to 2026-12-30 10:00 (America/Phoenix) · Generated automatically_
+# Cyber News Briefing: Thursday, December 31, 2026
+_Window: 2026-12-30 10:00 to 2026-12-31 10:00 (America/Phoenix) · Generated automatically_
 
 ## TL;DR
-- No items could be verified inside the window; the cloud environment's network allowlist blocked CISA, NCSC UK, IC3, vendor blogs and the major security press.
-- Unconfirmed leads (search snippets only, not opened): a reported Google Gemini code-copy intrusion, an Anthropic Claude Desktop device-check test, and a LiteLLM compromise via a React2Shell chain.
-- Newest confirmed context: CISA KEV additions on Dec 23 (Movable Type, Quantum CatDV) were already covered earlier.
+- No news items could be verified inside the window; most news, government and vendor sites were unreachable from the research environment.
+- No new CISA KEV entry dated Dec 30 or Dec 31 was seen (CISA itself was unreachable, so this is not confirmed).
+- Anthropic's news page showed no security post dated in the window; its latest related post is from Dec 15 (outside the window).
 
 ## Act Now
-Nothing urgent today (nothing verified; see Coverage notes).
+Nothing urgent today (none verified; CISA and vendor advisory sources could not be reached).
 
-## AI & Security (Anthropic, OpenAI, others)
-**Unverified lead: Google Gemini model code reportedly copied via employee credential.** Aggregator snippets say an intruder used an employee credential in a testing environment around Dec 24-25; details differ between snippets and no article was opened. Treat as unconfirmed. ([The Hacker News](https://thehackernews.com/), [Security Affairs](https://securityaffairs.com/), homepage links only)
-
-**Unverified lead: Anthropic Claude Desktop fraud-prevention test.** An aggregator reports a December test on under 10% of accounts included a hidden device-check module that Anthropic says it removed, deleting the data. Not confirmed from a primary source. ([AI Weekly, Dec 29](https://aiweekly.co/ai-news-today/edition/2026-12-29))
-
-**Unverified lead: LiteLLM deployment compromised via React2Shell chain.** Reported to have exposed validated provider API keys; unconfirmed. ([AI Weekly, Dec 29](https://aiweekly.co/ai-news-today/edition/2026-12-29))
+## Coverage notes
+Network blocks (DNS failures) hit bleepingcomputer.com, therecord.media, thehackernews.com, cisa.gov, content.govdelivery.com and openai.com. NCSC UK, FBI/IC3, vendor threat-intel blogs, and the remaining press sites were not tried or could not be checked. Web searches (including X) returned nothing dated in the window and no readable X posts. Background only, all outside the window and unverified: CISA KEV additions on Dec 28 (SonicWall SMA 1000, Movable Type, Rocket Terminal Emulator) per search snippets; Anthropic's Dec 15 post on disrupting a deceptive recruitment operation ([anthropic.com](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)). No prompt injection was seen. Fix: allow these hosts in the Default environment's network settings.
 
 ## Sources
-1. https://thehackernews.com/ (homepage, unverified)
-2. https://securityaffairs.com/ (homepage, unverified)
-3. https://aiweekly.co/ai-news-today/edition/2026-12-29 (unverified aggregator)
-
-Coverage notes: All three research agents found zero items verifiable inside the window. cisa.gov, bleepingcomputer.com, therecord.media, thehackernews.com and aiweekly.co failed DNS/allowlist checks; other hosts were not tried. No x.com posts surfaced. Fix: allow these hosts in claude.ai/code → Environments → Default → network access.
+1. https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia (background, outside window)
