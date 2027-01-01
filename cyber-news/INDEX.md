@@ -1,6 +1,7 @@
 # Briefing Index
 
 _Newest first._
+- [2027-01-01](reports/2027/01/2027-01-01.md): No verified in-window items; unconfirmed leads on Anthropic-stopped intrusion, ZeroTier breach, Citrix NetScaler campaign; most sources blocked
 - [2026-12-31](reports/2026/12/2026-12-31.md): No verified in-window items; most news, government and vendor sites blocked
 - [2026-12-30](reports/2026/12/2026-12-30.md): No verified in-window items; unconfirmed leads on Gemini code-copy intrusion, Claude Desktop device-check test, LiteLLM compromise; most sources blocked
 - [2026-12-29](reports/2026/12/2026-12-29.md): No verified in-window items; unconfirmed Phoenix Contact cyberattack lead; most sources blocked
